@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  font-size: 1.6rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+button {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+/* Class Ngăn chặn hành vi lăn chuột */
+.no-scroll {
+  overflow: hidden;
+}
+.modal-open {
+  margin: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  border: solid #333 2px;
+}
+.modal-open:active {
+  background-color: #333;
+  color: #fff;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  visibility: hidden;
+  transition: all ease 0.3s;
+}
+.modal-backdrop.show {
+  opacity: 1;
+  visibility: visible;
+}
+.modal-container {
+  position: relative;
+  width: min(600px, 70%);
+  max-height: 40vh;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: #fff;
+  overflow-y: auto;
+  transform: scale(0);
+  transition: all ease 0.3s;
+}
+.modal-backdrop.show .modal-container {
+  transform: scale(1);
+}
+.modal-close {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ccc;
+  font-size: 1.7rem;
+  transition: all ease 0.3s;
+}
+.modal-close:hover {
+  color: red;
+  transform: scale(1.1);
+}

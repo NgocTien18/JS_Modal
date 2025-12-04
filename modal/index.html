@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Test Modal</title>
+  </head>
+  <body>
+    <button id="open-modal-1" class="modal-open">Open modal-1</button>
+    <button id="open-modal-2" class="modal-open">Open modal-2</button>
+
+    <!-- template List -->
+    <template id="modal-1">
+      <h1>Đây là Modal 1</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illum atque,
+        minus recusandae incidunt laborum iure omnis, minima, aliquam voluptates
+        repellendus officia praesentium dolor ab ipsa maxime voluptatibus
+        accusantium in doloribus ad pariatur est nostrum?
+      </p>
+      <img
+        src="https://i.pinimg.com/736x/ea/f3/06/eaf3065a8abc884db6c766b7b8f254f9.jpg"
+        width="100%"
+        alt=""
+      />
+      <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste
+        necessitatibus earum eaque doloremque, nobis quasi odio enim
+        voluptatibus, exercitationem laboriosam veritatis numquam commodi?
+      </p>
+    </template>
+
+    <template id="modal-2">
+      <h1>Login</h1>
+      <form id="login-form" action="">
+        <label for="email">Email</label><br />
+        <input type="email" name="email" id="email" /><br /><br />
+        <label for="password">Password</label><br />
+        <input type="password" name="password" id="password" /><br /><br />
+        <input type="submit" value="Login" />
+      </form>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
